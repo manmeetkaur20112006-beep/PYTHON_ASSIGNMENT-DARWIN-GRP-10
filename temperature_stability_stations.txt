@@ -1,0 +1,2 @@
+Most Stable: Sydney: StdDev 11.3°C
+Most Variable: Perth: StdDev 11.6°C

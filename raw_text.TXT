@@ -1,0 +1,8 @@
+Hello World! This is a Sample Text File.
+abcdefghijklmnopqrstuvwxyz
+ABCDEFGHIJKLMNOPQRSTUVWXYZ
+Numbers: 1234567890
+Punctuation: !@#$%^&*()_+-=[]{}|;':",./<>?
+Testing encryption and decryption logic.
+Edge cases: a, m, n, z, A, M, N, Z
+

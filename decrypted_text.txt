@@ -1,0 +1,8 @@
+Hewwd Hdgwd! Ests ts a Daxewe Eext Ftwe.
+abcdefgstuvwxcdefgstuvwxyz
+PQCDEFGHIJKLMNOPQCDEFGHIJK
+Nuxbegs: 1234567890
+Pucctuattdc: !@#$%^&*()_+-=[]{}|;':",./<>?
+Eesttcg eccgyettdc acd decgyettdc wdgtc.
+Edge cases: a, x, c, z, P, M, N, K
+

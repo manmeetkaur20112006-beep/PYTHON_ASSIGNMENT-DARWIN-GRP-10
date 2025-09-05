@@ -1,0 +1,4 @@
+Summer: 24.8°C
+Autumn: 24.9°C
+Winter: 25.4°C
+Spring: 24.4°C
